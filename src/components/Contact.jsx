@@ -155,7 +155,7 @@ export default function Contact() {
                 style={{ width: 8, height: 8, borderRadius: '50%', background: '#10b981' }}
               />
               <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', color: '#10b981' }}>
-                Available for opportunities
+                Available for opportunities! LOL
               </span>
             </motion.div>
           </motion.div>
